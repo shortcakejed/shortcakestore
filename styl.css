@@ -1,0 +1,105 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8e7f1; /* لون وردي فاتح جداً للخلفية */
+    background-image: 
+        linear-gradient(45deg, #ffd1e0 25%, transparent 25%), /* كاروهات وردية */
+        linear-gradient(-45deg, #ffd1e0 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #ffd1e0 75%),
+        linear-gradient(-45deg, transparent 75%, #ffd1e0 75%);
+    background-size: 40px 40px; /* حجم الكاروهات */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    direction: rtl; /* اتجاه الكتابة من اليمين لليسار */
+    text-align: right;
+    overflow: hidden; 
+    position: relative; 
+}
+
+/* جزء الفاكهة في الزاوية */
+.fruit-corner {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 250px;
+    height: 250px;
+    background-image: 
+         /* فراولة */
+         /* توت */
+          /* مانجو */
+    background-size: 90px, 80px, 100px;
+    background-position: 
+        top 20px right 30px,
+        top 80px right 80px,
+        top 150px right 20px;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    color: #a0528e;
+    margin-bottom: 35px;
+    font-size: 2.2em;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+}
+
+.option {
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    color: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.option:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.option h2 {
+    margin-top: 0;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.option p {
+    font-size: 1.1em;
+    margin: 0;
+}
+
+.option a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+    padding-bottom: 2px;
+}
+
+.option a:hover {
+    border-bottom-color: #fff;
+}
+
+.pink-light {
+    background-color: #f7a7bb;
+}
+
+.pink-medium {
+    background-color: #e6809c;
+}
+
+.pink-dark {
+    background-color: #d15d7e;
+}
